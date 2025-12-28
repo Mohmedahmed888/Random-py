@@ -1,0 +1,14 @@
+Execution Order:
+P5: Start = 6.60, End = 12.90
+P1: Start = 12.90, End = 22.18
+P4: Start = 22.18, End = 32.94
+P9: Start = 32.94, End = 47.27
+P6: Start = 47.27, End = 56.51
+P8: Start = 56.51, End = 65.96
+P3: Start = 65.96, End = 64.00
+P2: Start = 64.00, End = 78.34
+P10: Start = 78.34, End = 84.50
+P7: Start = 84.50, End = 95.84
+
+Average Turnaround Time: 47.74
+Average Waiting Time: 38.82
