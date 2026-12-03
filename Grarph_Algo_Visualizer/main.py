@@ -1,4 +1,4 @@
-from ui.visualizer import GraphVisualizer
+from visualizer import GraphVisualizer
 
 if __name__ == "__main__":
     app = GraphVisualizer()
