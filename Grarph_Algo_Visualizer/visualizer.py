@@ -3,8 +3,8 @@ import tkinter as tk
 import json
 import math
 from collections import deque
-from graph.graph import Graph
-from graph.algorithms import GraphAlgorithms h
+from graph import Graph
+from algorithms import GraphAlgorithms
 
 class GraphVisualizer(ctk.CTk):
     def __init__(self):
